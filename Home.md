@@ -3,7 +3,7 @@ Welcome to the sortingAlgoritmsComparison wiki!
 # Sorting Algorithms Comparison
 
 ### The following picture shows the scale of memory used
-![Diagram of Memory used.](file:///C:/Users/iseba/Downloads/chart.png)
+![Memory Used Diagram](https://docs.google.com/spreadsheets/d/e/2PACX-1vTsKnnhJQ449B7lSrU7TfwowJYLy6RjmRCtefY-QjO2m5Ul9Ro2MYmsbrwj9UlYWRF9rWK8EAOXAWko/pubchart?oid=1930859914&format=interactive)
 
 ## **Fastest: QuickSort Algorithm(n)**
 
